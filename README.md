@@ -484,7 +484,7 @@ These mentors help guide and review contributions for the GSSoC program:
 ## 📄 License
 
 Apache 2.0 — made for GSoC beginners, by people who've been there.
-Share it with anyone applying! Applications open **March 16, 2026**. 🙌
+Share it with anyone exploring GSoC! Check the [official GSoC website](https://summerofcode.withgoogle.com/) for current application dates. 🙌
 <center>
   
 ![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
